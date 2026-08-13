@@ -319,7 +319,7 @@ export default function POS() {
                       </button>
 
                       <div>
-                        <h1 className={`text-xl font-bold ${isDark ? "text-zinc-100" : "text-slate-900"}`}>
+                        <h1 className={`text-xl font-bold ${isDark ? "text-zinc-100" : "text-black"}`}>
   Point of Sale
 </h1>
                         <p
